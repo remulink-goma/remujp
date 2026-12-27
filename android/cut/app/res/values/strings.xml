@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android版 REMUJP CUT の画面文言。日本語が基準 (values/)。
+     他の言語は values-<locale>/strings.xml に置き、端末のシステム言語に
+     合わせて自動で切り替わる。言語セットと訳の土台は Windows版
+     REMUJP_CUT (cut-app/Strings.*.cs) の13言語とそろえてある。
+     文言の決まり: 「〜しません」式の、できないことの宣言は書かない
+     (対応形式のような役に立つ情報は書く)。 -->
+<resources>
+    <!-- 画面 (MainActivity) -->
+    <string name="app_title">REMUJP CUT (Android試作)</string>
+    <string name="pick_file">ファイルを選ぶ</string>
+    <string name="file_none">未選択</string>
+    <string name="preview_unsupported">この形式はプレビューできません（切り出しはできます）</string>
+    <string name="play_pause">再生/一時停止</string>
+    <string name="prev_frame">前フレーム</string>
+    <string name="next_frame">次フレーム</string>
+    <string name="set_start_here">ここから</string>
+    <string name="set_end_here">ここまで</string>
+    <string name="add_span">区間を追加</string>
+    <string name="play_selection_btn">選択を再生</string>
+    <string name="pending_none">いまの選択: ファイルを開くと全体が選択されます</string>
+    <string name="pending_head">いまの選択（数字は手で直せます）</string>
+    <string name="band_frame_prefix">"フレーム "</string>
+    <string name="band_from">" から "</string>
+    <string name="band_to">" まで"</string>
+    <string name="spans_head">残す区間（タップで選ぶと、その区間の先頭へ移動します）</string>
+    <string name="delete_span">選択した区間を削除</string>
+    <string name="export_one">1本にして出す</string>
+    <string name="save_result">結果を保存</string>
+    <string name="play_result">結果を再生</string>
+    <string name="dest_head">書き出し結果の自動保存先</string>
+    <string name="dest_choose">保存先を選ぶ</string>
+    <string name="dest_reset">既定に戻す</string>
+    <string name="dest_label_fmt">保存先: %1$s</string>
+    <string name="dest_reset_done_fmt">保存先を既定（%1$s）に戻しました</string>
+    <string name="dest_set_fmt">保存先を設定しました: %1$s</string>
+    <string name="dest_perm_failed_fmt">保存先の許可を保持できませんでした: %1$s</string>
+    <string name="open_file_first">先にファイルを開いてください</string>
+    <string name="tap_span_first">先に区間をタップして選んでください</string>
+    <string name="pos_fmt">%1$s / %2$s  （フレーム %3$d / %4$d）</string>
+    <string name="frame_not_number">フレーム番号は数字で入れてください</string>
+    <string name="frame_range_fmt">フレームは 1 から %1$d の間です</string>
+    <string name="start_adjusted">始まりが終わりより後にならないように合わせました</string>
+    <string name="end_adjusted">終わりが始まりより前にならないように合わせました</string>
+    <string name="end_before_start">終わりのフレームが始まりより前です</string>
+    <string name="span_item_fmt">区間%1$d: フレーム %2$d から フレーム %3$d まで</string>
+    <string name="spans_restored_fmt">前回の区間指定を復元しました（%1$d区間）</string>
+    <string name="probing_fmt">%1$s（調べています…）</string>
+    <string name="file_info_fmt">%1$s (%2$d bytes)\n%3$s %4$dx%5$d / %6$s / %7$dフレーム</string>
+    <string name="unsupported_ext_fmt">対応していない拡張子です: %1$s（mp4/mkv/ts/m2ts/mov/avi/flv/wmv/m4v/mpg/mpeg/webm のみ）</string>
+    <string name="open_failed_fmt">開けませんでした: %1$s</string>
+    <string name="load_failed_fmt">読み込み失敗: %1$s</string>
+    <string name="done_fmt">完了: %1$s (%2$d bytes)</string>
+    <string name="failed_fmt">失敗: %1$s</string>
+    <string name="saved">保存しました</string>
+    <string name="save_failed_fmt">保存失敗: %1$s</string>
+    <string name="no_result_yet">結果がまだありません。先に「1本にして出す」で書き出してください</string>
+    <string name="result_missing_fmt">結果のファイルが見つかりませんでした: %1$s</string>
+    <string name="no_player">再生できるアプリが見つかりませんでした</string>
+    <string name="play_open_failed_fmt">再生を開けませんでした: %1$s</string>
+    <string name="playing_result_fmt">結果を再生します: %1$s</string>
+    <string name="playing_selection_fmt">選択を再生します: フレーム %1$d から フレーム %2$d まで</string>
+
+    <!-- 書き出しサービス (ExportService) -->
+    <string name="channel_export">書き出し</string>
+    <string name="notif_exporting">書き出し中…</string>
+    <string name="notif_done">書き出しが終わりました</string>
+    <string name="notif_failed">書き出しに失敗しました</string>
+    <string name="autosave_fmt">自動保存: %1$s に保存しました</string>
+    <string name="autosave_fallback_fmt">自動保存: %1$s、%2$s に保存しました</string>
+    <string name="autosave_failed_fmt">自動保存に失敗しました: %1$s（「結果を保存」から保存してください）</string>
+
+    <!-- 自動保存先 (AutoDest) -->
+    <string name="dest_default_fmt">%1$s（既定）</string>
+    <string name="sd_movies_fmt">%1$sの %2$s</string>
+    <string name="sd_card_name">SDカード</string>
+    <string name="chosen_folder">選んだフォルダ</string>
+    <string name="fallback_chosen">選んだ保存先が使えなかったため</string>
+    <string name="fallback_sd">SDカードが使えなかったため</string>
+    <string name="err_dest_no_permission">保存先フォルダの許可がありません</string>
+    <string name="err_dest_create">保存先にファイルを作れませんでした</string>
+    <string name="err_dest_open">保存先を開けませんでした</string>
+    <string name="err_storage_create">端末の保存領域にファイルを作れませんでした</string>
+    <string name="err_storage_open">端末の保存領域を開けませんでした</string>
+    <string name="err_save_permission">保存の許可がありません</string>
+    <string name="err_folder_create">保存先フォルダを作れませんでした</string>
+
+    <!-- 切り出しの芯 (Core)。Core は Android API を使わないので、
+         文言はこの表を MainActivity が読み込んで差し込む。
+         差し込まれなければ日本語のまま (ホスト側テスト用)。 -->
+    <string name="core_failed_what_fmt">%1$sに失敗しました: %2$s</string>
+    <string name="core_what_video_copy">映像コピー</string>
+    <string name="core_what_reencode">境界の作り直し</string>
+    <string name="core_what_audio">音声</string>
+    <string name="core_what_audio_join">音声の連結</string>
+    <string name="core_what_output">出力</string>
+    <string name="core_no_video">映像がありません。この試作では動画ファイルだけ切れます。</string>
+    <string name="core_unsupported_codec_fmt">この動画は %1$s で録れています。この試作で切れるのは H.264 と MPEG-2 と VP8/VP9 の動画だけです。全体を作り直す逃げ道へは黙って進みません。</string>
+    <string name="core_hevc_name">HEVC（高効率動画）</string>
+    <string name="core_no_audio">音声がありません。この試作は音のある動画用です。</string>
+    <string name="core_no_frames">映像フレームを読めませんでした。</string>
+    <string name="core_no_spans">区間がありません。残す区間を追加してください。</string>
+    <string name="core_span_out_of_range_fmt">%1$s から %2$s は録画の範囲（0:00:00.000 から %3$s）の外です。</string>
+    <string name="core_span_end_before_start">終わりが始まりより前か同じ区間があります。</string>
+    <string name="core_spans_overlap">区間が重なっています。</string>
+    <string name="core_plan_fmt">%1$d区間、合計 %2$s。作り直すのは境界の %3$.1f秒ぶんだけ、残り %4$.1f秒はコピーです。</string>
+    <string name="core_joining">つないでいます…</string>
+    <string name="core_done_fmt">できました（%1$d秒）</string>
+    <string name="core_no_workdir">作業フォルダを作れませんでした。</string>
+    <string name="balance_check">左右を合わせてからマスタリング</string>
+    <string name="target_label">目標レベル</string>
+    <string name="target_unit">LUFS</string>
+    <string name="caution_mastering">マスタリングします。長いファイルは時間がかかり過ぎます。短い曲だけに</string>
+    <string name="caution_level">音量はLUFSで測って、目標レベルにそろえます。YouTubeやSpotifyが音量をそろえる時に使う、今の標準の測り方です</string>
+    <string name="credit_mastering">マスタリングは「音圧爆上げ君」系のエンジン（phase_limiter）が行います。</string>
+    <string name="sound_head">音を整える</string>
+    <string name="sound_none">音はそのまま</string>
+    <string name="sound_level">音量調整（LUFS）</string>
+    <string name="sound_mastering">マスタリング</string>
+    <string name="caution_none">選んだ区間（なければ全体）を、そのままの音で出します。</string>
+    <string name="finish_btn">仕上げる</string>
+    <string name="stage_cutting">切り出し中…</string>
+    <string name="stage_leveling">音量調整中…</string>
+    <string name="stage_mastering">マスタリング中…</string>
+    <string name="notif_cutting">切り出しています</string>
+    <string name="notif_leveling">音量を調整しています</string>
+    <string name="notif_mastering">マスタリングしています</string>
+    <string name="notif_elapsed_fmt">%1$s（%2$s 経過）</string>
+    <string name="channel_finish">仕上げの処理</string>
+    <string name="app_name">REMUJP CUT</string>
+    <string name="cancel_btn">やめる</string>
+    <string name="cancelling">やめています…</string>
+    <string name="cancelled_msg">やめました</string>
+</resources>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android版 REMUJP VOL (試作) の画面文言。ドイツ語。 -->
+<resources>
+    <string name="app_name">REMUJP_VOL</string>
+    <string name="title_text">REMUJP VOL (Android-Testversion)</string>
+
+    <string name="pick_file">Datei wählen</string>
+    <string name="not_selected">Nicht ausgewählt</string>
+    <string name="file_size">%1$s (%2$d bytes)</string>
+
+    <string name="dest_choose">Zielordner wählen</string>
+    <string name="dest_reset">Auf Standard zurücksetzen</string>
+    <string name="dest_label_default">Ziel: %1$s (Standard)</string>
+    <string name="dest_label_folder">Ziel: %1$s</string>
+    <string name="folder_place">Ordner „%1$s“</string>
+    <string name="chosen_folder_generic">Ausgewählter Ordner</string>
+    <string name="dest_set_failed">Ziel konnte nicht festgelegt werden: %1$s</string>
+
+    <string name="mode_mastering_label">Mastering (mastering5 / -9)</string>
+    <string name="mode_level_label">Lautstärke anpassen (LUFS)</string>
+    <string name="balance_check">Links und rechts vor dem Mastering ausgleichen</string>
+    <string name="target_label">Zielpegel</string>
+    <string name="target_unit">LUFS</string>
+    <string name="caution_mastering">Mastering. Lange Dateien dauern viel zu lange — nur für kurze Songs</string>
+    <string name="caution_level">Die Lautstärke wird in LUFS gemessen und auf den Zielpegel angeglichen. Das ist die aktuelle Standardmessung, die auch YouTube und Spotify zum Angleichen der Lautstärke verwenden</string>
+    <string name="credit_mastering">Das Mastering übernimmt die Engine der 音圧爆上げ君-Reihe (phase_limiter).</string>
+
+    <string name="run_button">Ausführen</string>
+    <string name="running_mastering">Mastering läuft…</string>
+    <string name="running_level">Lautstärke wird angepasst…</string>
+    <string name="save_result">Ergebnis speichern</string>
+    <string name="play_result">Abspielen</string>
+
+    <string name="autosave_chosen_unusable_prefix">Das gewählte Ziel konnte nicht verwendet werden, </string>
+    <string name="autosave_saved">In %1$s gespeichert: %2$s</string>
+    <string name="autosave_failed">Automatisches Speichern fehlgeschlagen (%1$s). Sie können über „Ergebnis speichern“ speichern.</string>
+    <string name="autosave_note_sd">Die SD-Karte konnte nicht verwendet werden, </string>
+
+    <string name="load_failed">Laden fehlgeschlagen: %1$s</string>
+    <string name="saved">Gespeichert</string>
+    <string name="save_failed">Speichern fehlgeschlagen: %1$s</string>
+    <string name="playing_restart_hint">Wiedergabe läuft (erneut tippen, um von vorn zu beginnen)</string>
+    <string name="play_failed">Wiedergabe fehlgeschlagen: %1$s</string>
+
+    <string name="channel_name">Verarbeitung läuft</string>
+    <string name="channel_desc">Benachrichtigungen während Mastering / Lautstärkeanpassung</string>
+    <string name="notif_elapsed">Verstrichene Zeit: %1$s</string>
+    <string name="notif_done_title">Fertig</string>
+    <string name="notif_failed_title">Fehlgeschlagen</string>
+    <string name="notif_done_saved">%1$s (in %2$s gespeichert)</string>
+    <string name="notif_done_autosave_failed">%1$s (automatisches Speichern fehlgeschlagen)</string>
+
+    <string name="log_done">Fertig: %1$s (%2$d bytes)</string>
+    <string name="log_failed">Fehlgeschlagen: %1$s</string>
+    <string name="log_autosave">Automatisches Speichern: %1$s / %2$s</string>
+    <string name="log_chosen_unusable">Das gewählte Ziel konnte nicht verwendet werden (%1$s). Speichern in %2$s.</string>
+    <string name="log_sd_failed">Speichern auf der SD-Karte nicht möglich (%1$s). Speichern im internen Speicher unter %2$s.</string>
+    <string name="log_autosave_failed">Automatisches Speichern fehlgeschlagen: %1$s</string>
+
+    <string name="sd_place_label">%1$s auf der SD-Karte</string>
+
+    <string name="err_folder_not_found">Zielordner nicht gefunden</string>
+    <string name="err_create_failed">Datei konnte nicht erstellt werden</string>
+    <string name="err_open_write_failed">Öffnen zum Schreiben nicht möglich</string>
+    <string name="err_no_storage_permission">Ohne Speicherberechtigung kann nicht in das Standardziel geschrieben werden</string>
+    <string name="err_mediastore_failed">Registrierung in MediaStore nicht möglich</string>
+    <string name="err_mkdir_failed">Zielordner konnte nicht erstellt werden</string>
+
+    <string name="files_selected_count">%1$d Dateien ausgewählt</string>
+    <string name="clear_queue">Liste leeren</string>
+    <string name="duplicate_skipped">%1$d bereits in der Liste, nicht hinzugefügt</string>
+    <string name="batch_progress">%1$d/%2$d %3$s</string>
+    <string name="log_batch_item">Verarbeitung %1$d/%2$d: %3$s</string>
+    <string name="batch_summary">Fertig %1$d / Fehlgeschlagen %2$d</string>
+    <string name="batch_failed_label">Fehlgeschlagen: %1$s</string>
+    <string name="log_batch_kept">Automatisches Speichern fehlgeschlagen, das Ergebnis wurde daher in der App behalten: %1$s</string>
+    <string name="cancel_btn">Abbrechen</string>
+    <string name="cancelling">Wird abgebrochen…</string>
+    <string name="cancelled_msg">Abgebrochen</string>
+    <string name="batch_cancelled_fmt">Abgebrochen (%1$d fertig)</string>
+</resources>

@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>REMUJP_VOL</AssemblyName>
+    <ApplicationIcon>..\icons\REMUJP_VOL.ico</ApplicationIcon>
+    <RootNamespace>REMUJP_VOL</RootNamespace>
+    <Version>0.1.15</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="ffmpeg.exe.gz" />
+    <EmbeddedResource Include="FFMPEG-LICENSE.txt" />
+  </ItemGroup>
+</Project>

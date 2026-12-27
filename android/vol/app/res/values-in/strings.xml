@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">REMUJP_VOL</string>
+    <string name="title_text">REMUJP VOL (uji coba Android)</string>
+
+    <string name="pick_file">Pilih file</string>
+    <string name="not_selected">Belum dipilih</string>
+    <string name="file_size">%1$s (%2$d bytes)</string>
+
+    <string name="dest_choose">Pilih folder penyimpanan</string>
+    <string name="dest_reset">Kembali ke bawaan</string>
+    <string name="dest_label_default">Tujuan simpan: %1$s (bawaan)</string>
+    <string name="dest_label_folder">Tujuan simpan: %1$s</string>
+    <string name="folder_place">folder \"%1$s\"</string>
+    <string name="chosen_folder_generic">Folder yang dipilih</string>
+    <string name="dest_set_failed">Gagal mengatur tujuan simpan: %1$s</string>
+
+    <string name="mode_mastering_label">Mastering (mastering5 / -9)</string>
+    <string name="mode_level_label">Penyesuaian volume (LUFS)</string>
+    <string name="balance_check">Seimbangkan kiri dan kanan sebelum mastering</string>
+    <string name="target_label">Level target</string>
+    <string name="target_unit">LUFS</string>
+    <string name="caution_mastering">Mastering. File panjang memakan waktu terlalu lama — khusus lagu pendek</string>
+    <string name="caution_level">Volume diukur dengan LUFS dan disetel ke level target. Ini adalah cara pengukuran standar saat ini yang digunakan YouTube dan Spotify untuk menyamakan volume</string>
+    <string name="credit_mastering">Mastering dilakukan oleh mesin seri 音圧爆上げ君 (phase_limiter).</string>
+
+    <string name="run_button">Jalankan</string>
+    <string name="running_mastering">Sedang mastering…</string>
+    <string name="running_level">Sedang menyesuaikan volume…</string>
+    <string name="save_result">Simpan hasil</string>
+    <string name="play_result">Putar</string>
+
+    <string name="autosave_chosen_unusable_prefix">Tujuan simpan yang dipilih tidak dapat digunakan, jadi </string>
+    <string name="autosave_saved">Disimpan di %1$s: %2$s</string>
+    <string name="autosave_failed">Simpan otomatis gagal (%1$s). Anda dapat menyimpan dari \"Simpan hasil\".</string>
+    <string name="autosave_note_sd">kartu SD tidak dapat digunakan, jadi </string>
+
+    <string name="load_failed">Gagal memuat: %1$s</string>
+    <string name="saved">Disimpan</string>
+    <string name="save_failed">Gagal menyimpan: %1$s</string>
+    <string name="playing_restart_hint">Sedang diputar (tekan lagi untuk dari awal)</string>
+    <string name="play_failed">Gagal memutar: %1$s</string>
+
+    <string name="channel_name">Menjalankan pemrosesan</string>
+    <string name="channel_desc">Notifikasi saat mastering / penyesuaian volume berjalan</string>
+    <string name="notif_elapsed">Waktu berlalu: %1$s</string>
+    <string name="notif_done_title">Selesai</string>
+    <string name="notif_failed_title">Gagal</string>
+    <string name="notif_done_saved">%1$s (disimpan di %2$s)</string>
+    <string name="notif_done_autosave_failed">%1$s (simpan otomatis gagal)</string>
+
+    <string name="log_done">Selesai: %1$s (%2$d bytes)</string>
+    <string name="log_failed">Gagal: %1$s</string>
+    <string name="log_autosave">Simpan otomatis: %1$s / %2$s</string>
+    <string name="log_chosen_unusable">Tujuan simpan yang dipilih tidak dapat digunakan (%1$s). Akan disimpan di %2$s.</string>
+    <string name="log_sd_failed">Tidak dapat menyimpan ke kartu SD (%1$s). Akan disimpan di %2$s di penyimpanan internal.</string>
+    <string name="log_autosave_failed">Simpan otomatis gagal: %1$s</string>
+
+    <string name="sd_place_label">%1$s di kartu SD</string>
+
+    <string name="err_folder_not_found">Folder penyimpanan tidak ditemukan</string>
+    <string name="err_create_failed">Tidak dapat membuat file</string>
+    <string name="err_open_write_failed">Tidak dapat membuka untuk menulis</string>
+    <string name="err_no_storage_permission">Tidak ada izin penyimpanan, tidak dapat menulis ke tujuan simpan bawaan</string>
+    <string name="err_mediastore_failed">Tidak dapat mendaftar ke MediaStore</string>
+    <string name="err_mkdir_failed">Tidak dapat membuat folder penyimpanan</string>
+
+    <string name="files_selected_count">%1$d file dipilih</string>
+    <string name="clear_queue">Bersihkan daftar</string>
+    <string name="duplicate_skipped">%1$d sudah ada di daftar, tidak ditambahkan</string>
+    <string name="batch_progress">%1$d/%2$d %3$s</string>
+    <string name="log_batch_item">Memproses %1$d/%2$d: %3$s</string>
+    <string name="batch_summary">Selesai %1$d / Gagal %2$d</string>
+    <string name="batch_failed_label">Gagal: %1$s</string>
+    <string name="log_batch_kept">Simpan otomatis gagal, jadi hasil disimpan di dalam aplikasi: %1$s</string>
+    <string name="cancel_btn">Batal</string>
+    <string name="cancelling">Membatalkan…</string>
+    <string name="cancelled_msg">Dibatalkan</string>
+    <string name="batch_cancelled_fmt">Dibatalkan (%1$d selesai)</string>
+</resources>

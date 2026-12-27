@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">REMUJP_VOL</string>
+    <string name="title_text">REMUJP VOL (Android परीक्षण)</string>
+
+    <string name="pick_file">फ़ाइल चुनें</string>
+    <string name="not_selected">चयनित नहीं</string>
+    <string name="file_size">%1$s (%2$d bytes)</string>
+
+    <string name="dest_choose">सहेजने का फ़ोल्डर चुनें</string>
+    <string name="dest_reset">डिफ़ॉल्ट पर वापस करें</string>
+    <string name="dest_label_default">सहेजने का स्थान: %1$s (डिफ़ॉल्ट)</string>
+    <string name="dest_label_folder">सहेजने का स्थान: %1$s</string>
+    <string name="folder_place">फ़ोल्डर \"%1$s\"</string>
+    <string name="chosen_folder_generic">चुना गया फ़ोल्डर</string>
+    <string name="dest_set_failed">सहेजने का स्थान सेट करने में विफल: %1$s</string>
+
+    <string name="mode_mastering_label">मास्टरिंग (mastering5 / -9)</string>
+    <string name="mode_level_label">वॉल्यूम समायोजन (LUFS)</string>
+    <string name="balance_check">मास्टरिंग से पहले बाएँ और दाएँ को मिलाएँ</string>
+    <string name="target_label">लक्ष्य स्तर</string>
+    <string name="target_unit">LUFS</string>
+    <string name="caution_mastering">मास्टरिंग। लंबी फ़ाइलों में बहुत ज़्यादा समय लगता है — सिर्फ़ छोटे गानों के लिए</string>
+    <string name="caution_level">वॉल्यूम LUFS में मापा जाता है और लक्ष्य स्तर पर सेट किया जाता है। यह वर्तमान मानक माप है जिसका उपयोग YouTube और Spotify वॉल्यूम बराबर करने के लिए करते हैं</string>
+    <string name="credit_mastering">मास्टरिंग 音圧爆上げ君 श्रृंखला के इंजन (phase_limiter) द्वारा की जाती है।</string>
+
+    <string name="run_button">चलाएँ</string>
+    <string name="running_mastering">मास्टरिंग हो रही है…</string>
+    <string name="running_level">वॉल्यूम समायोजित हो रहा है…</string>
+    <string name="save_result">परिणाम सहेजें</string>
+    <string name="play_result">बजाएँ</string>
+
+    <string name="autosave_chosen_unusable_prefix">चुना गया सहेजने का स्थान उपयोग नहीं किया जा सका, इसलिए </string>
+    <string name="autosave_saved">%1$s में सहेजा गया: %2$s</string>
+    <string name="autosave_failed">स्वचालित सहेजना विफल (%1$s)। \"परिणाम सहेजें\" से सहेज सकते हैं।</string>
+    <string name="autosave_note_sd">SD कार्ड उपयोग नहीं किया जा सका, इसलिए </string>
+
+    <string name="load_failed">लोड विफल: %1$s</string>
+    <string name="saved">सहेजा गया</string>
+    <string name="save_failed">सहेजना विफल: %1$s</string>
+    <string name="playing_restart_hint">बज रहा है (फिर से दबाने पर शुरू से)</string>
+    <string name="play_failed">बजाना विफल: %1$s</string>
+
+    <string name="channel_name">प्रोसेसिंग चल रही है</string>
+    <string name="channel_desc">मास्टरिंग / वॉल्यूम समायोजन चलने की सूचना</string>
+    <string name="notif_elapsed">बीता समय: %1$s</string>
+    <string name="notif_done_title">हो गया</string>
+    <string name="notif_failed_title">विफल</string>
+    <string name="notif_done_saved">%1$s (%2$s में सहेजा गया)</string>
+    <string name="notif_done_autosave_failed">%1$s (स्वचालित सहेजना विफल)</string>
+
+    <string name="log_done">पूर्ण: %1$s (%2$d bytes)</string>
+    <string name="log_failed">विफल: %1$s</string>
+    <string name="log_autosave">स्वचालित सहेजना: %1$s / %2$s</string>
+    <string name="log_chosen_unusable">चुना गया सहेजने का स्थान उपयोग नहीं किया जा सका (%1$s)। %2$s में सहेजा जाएगा।</string>
+    <string name="log_sd_failed">SD कार्ड में सहेजा नहीं जा सका (%1$s)। आंतरिक संग्रहण के %2$s में सहेजा जाएगा।</string>
+    <string name="log_autosave_failed">स्वचालित सहेजना विफल: %1$s</string>
+
+    <string name="sd_place_label">SD कार्ड का %1$s</string>
+
+    <string name="err_folder_not_found">सहेजने का फ़ोल्डर नहीं मिला</string>
+    <string name="err_create_failed">फ़ाइल नहीं बनाई जा सकी</string>
+    <string name="err_open_write_failed">लिखने के लिए नहीं खोला जा सका</string>
+    <string name="err_no_storage_permission">संग्रहण अनुमति नहीं है, इसलिए डिफ़ॉल्ट सहेजने के स्थान पर नहीं लिखा जा सकता</string>
+    <string name="err_mediastore_failed">MediaStore में पंजीकृत नहीं किया जा सका</string>
+    <string name="err_mkdir_failed">सहेजने का फ़ोल्डर नहीं बनाया जा सका</string>
+
+    <string name="files_selected_count">%1$d फ़ाइलें चयनित</string>
+    <string name="clear_queue">सूची साफ़ करें</string>
+    <string name="duplicate_skipped">%1$d पहले से सूची में हैं, नहीं जोड़े गए</string>
+    <string name="batch_progress">%1$d/%2$d %3$s</string>
+    <string name="log_batch_item">प्रोसेस हो रहा है %1$d/%2$d: %3$s</string>
+    <string name="batch_summary">पूर्ण %1$d / विफल %2$d</string>
+    <string name="batch_failed_label">विफल: %1$s</string>
+    <string name="log_batch_kept">स्वचालित सहेजना विफल, इसलिए परिणाम ऐप में रखा गया: %1$s</string>
+    <string name="cancel_btn">रद्द करें</string>
+    <string name="cancelling">रद्द किया जा रहा है…</string>
+    <string name="cancelled_msg">रद्द किया गया</string>
+    <string name="batch_cancelled_fmt">रद्द किया गया (%1$d पूर्ण)</string>
+</resources>

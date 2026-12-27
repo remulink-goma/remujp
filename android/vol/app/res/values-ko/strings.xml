@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">REMUJP_VOL</string>
+    <string name="title_text">REMUJP VOL (Android 시험판)</string>
+
+    <string name="pick_file">파일 선택</string>
+    <string name="not_selected">선택 안 함</string>
+    <string name="file_size">%1$s (%2$d bytes)</string>
+
+    <string name="dest_choose">저장 폴더 선택</string>
+    <string name="dest_reset">기본값으로 되돌리기</string>
+    <string name="dest_label_default">저장 위치: %1$s (기본)</string>
+    <string name="dest_label_folder">저장 위치: %1$s</string>
+    <string name="folder_place">폴더 「%1$s」</string>
+    <string name="chosen_folder_generic">선택한 폴더</string>
+    <string name="dest_set_failed">저장 위치 설정 실패: %1$s</string>
+
+    <string name="mode_mastering_label">마스터링 (mastering5 / -9)</string>
+    <string name="mode_level_label">볼륨 조정 (LUFS)</string>
+    <string name="balance_check">좌우를 맞춘 뒤 마스터링</string>
+    <string name="target_label">목표 레벨</string>
+    <string name="target_unit">LUFS</string>
+    <string name="caution_mastering">마스터링합니다. 긴 파일은 시간이 너무 오래 걸립니다. 짧은 곡만</string>
+    <string name="caution_level">볼륨은 LUFS로 측정해 목표 레벨에 맞춥니다. YouTube와 Spotify가 볼륨을 맞출 때 사용하는 현재 표준 측정 방식입니다</string>
+    <string name="credit_mastering">마스터링은 音圧爆上げ君 계열 엔진(phase_limiter)이 수행합니다.</string>
+
+    <string name="run_button">실행</string>
+    <string name="running_mastering">마스터링 중…</string>
+    <string name="running_level">볼륨 조정 중…</string>
+    <string name="save_result">결과 저장</string>
+    <string name="play_result">재생</string>
+
+    <string name="autosave_chosen_unusable_prefix">선택한 저장 위치를 사용할 수 없어서, </string>
+    <string name="autosave_saved">%1$s에 저장했습니다: %2$s</string>
+    <string name="autosave_failed">자동 저장에 실패했습니다 (%1$s). 「결과 저장」에서 저장할 수 있습니다.</string>
+    <string name="autosave_note_sd">SD카드를 사용할 수 없어서, </string>
+
+    <string name="load_failed">불러오기 실패: %1$s</string>
+    <string name="saved">저장했습니다</string>
+    <string name="save_failed">저장 실패: %1$s</string>
+    <string name="playing_restart_hint">재생 중 (다시 누르면 처음부터)</string>
+    <string name="play_failed">재생 실패: %1$s</string>
+
+    <string name="channel_name">처리 실행</string>
+    <string name="channel_desc">마스터링 / 볼륨 조정 실행 중 알림</string>
+    <string name="notif_elapsed">경과 시간 %1$s</string>
+    <string name="notif_done_title">완료</string>
+    <string name="notif_failed_title">실패</string>
+    <string name="notif_done_saved">%1$s (%2$s에 저장)</string>
+    <string name="notif_done_autosave_failed">%1$s (자동 저장 실패)</string>
+
+    <string name="log_done">완료: %1$s (%2$d bytes)</string>
+    <string name="log_failed">실패: %1$s</string>
+    <string name="log_autosave">자동 저장: %1$s / %2$s</string>
+    <string name="log_chosen_unusable">선택한 저장 위치를 사용할 수 없었습니다 (%1$s). %2$s에 저장합니다.</string>
+    <string name="log_sd_failed">SD카드에 저장할 수 없었습니다 (%1$s). 내부 저장소의 %2$s에 저장합니다.</string>
+    <string name="log_autosave_failed">자동 저장 실패: %1$s</string>
+
+    <string name="sd_place_label">SD카드의 %1$s</string>
+
+    <string name="err_folder_not_found">저장 폴더를 찾을 수 없습니다</string>
+    <string name="err_create_failed">파일을 만들 수 없었습니다</string>
+    <string name="err_open_write_failed">쓰기용으로 열 수 없었습니다</string>
+    <string name="err_no_storage_permission">스토리지 권한이 없어 기본 저장 위치에 쓸 수 없습니다</string>
+    <string name="err_mediastore_failed">MediaStore에 등록할 수 없었습니다</string>
+    <string name="err_mkdir_failed">저장 폴더를 만들 수 없었습니다</string>
+
+    <string name="files_selected_count">파일 %1$d개 선택됨</string>
+    <string name="clear_queue">목록 지우기</string>
+    <string name="duplicate_skipped">%1$d개는 이미 목록에 있어 추가하지 않았습니다</string>
+    <string name="batch_progress">%1$d/%2$d %3$s</string>
+    <string name="log_batch_item">처리 중 %1$d/%2$d: %3$s</string>
+    <string name="batch_summary">완료 %1$d개 / 실패 %2$d개</string>
+    <string name="batch_failed_label">실패: %1$s</string>
+    <string name="log_batch_kept">자동 저장에 실패하여 결과를 앱 안에 남겼습니다: %1$s</string>
+    <string name="cancel_btn">취소</string>
+    <string name="cancelling">취소 중…</string>
+    <string name="cancelled_msg">취소했습니다</string>
+    <string name="batch_cancelled_fmt">취소했습니다 (완료 %1$d개)</string>
+</resources>

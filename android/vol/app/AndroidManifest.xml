@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="jp.remu.vol"
+    android:versionCode="1"
+    android:versionName="0.1.0">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+    <!-- 広いストレージ権限なし。ファイルの選択も出力先もSAFだけ。ネット権限もなし。 -->
+    <!-- 実行中に他アプリへ切り替えても処理を止められないためのフォアグラウンド
+         サービス用。種別は dataSync (mediaProcessing は API 35 の種別だが、
+         コンパイル SDK 34 の aapt2 が値を知らず manifest に書けないため、
+         ツールチェーンを SDK 35 に上げるまでは dataSync で代替する。
+         起動は常に前面の画面からなので dataSync の制限には当たらない)。
+         通知許可は実行時に任意で求める (拒否されてもサービス自体は動く)。
+         WakeLock は実行中だけ。 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- 既定の自動保存先 (Movies/REMUJP_VOL) への書き込み用。API 29+ は
+         MediaStore で権限不要なので、この権限は 28 以下だけに効かせる。
+         保存先フォルダーを SAF で選んだ場合は全 API で権限不要。 -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:extractNativeLibs="true"
+        android:allowBackup="false"
+        android:theme="@android:style/Theme.Material.Light">
+        <activity android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <service android:name=".RunService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+    </application>
+</manifest>

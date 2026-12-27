@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>REMUJP_TIME</AssemblyName>
+    <ApplicationIcon>..\icons\REMUJP_TIME.ico</ApplicationIcon>
+    <RootNamespace>REMUJP_TIME</RootNamespace>
+    <Version>0.1.13</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\icons\REMUJP_TIME.ico" LogicalName="REMUJP_TIME.ico" />
+  </ItemGroup>
+</Project>

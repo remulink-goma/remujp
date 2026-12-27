@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">REMUJP_VOL</string>
+    <string name="title_text">REMUJP VOL (Android-testversie)</string>
+
+    <string name="pick_file">Bestand kiezen</string>
+    <string name="not_selected">Niet geselecteerd</string>
+    <string name="file_size">%1$s (%2$d bytes)</string>
+
+    <string name="dest_choose">Opslagmap kiezen</string>
+    <string name="dest_reset">Terug naar standaard</string>
+    <string name="dest_label_default">Opslaglocatie: %1$s (standaard)</string>
+    <string name="dest_label_folder">Opslaglocatie: %1$s</string>
+    <string name="folder_place">map \"%1$s\"</string>
+    <string name="chosen_folder_generic">Gekozen map</string>
+    <string name="dest_set_failed">Instellen van opslaglocatie mislukt: %1$s</string>
+
+    <string name="mode_mastering_label">Mastering (mastering5 / -9)</string>
+    <string name="mode_level_label">Volume aanpassen (LUFS)</string>
+    <string name="balance_check">Links en rechts gelijk maken voor mastering</string>
+    <string name="target_label">Doelniveau</string>
+    <string name="target_unit">LUFS</string>
+    <string name="caution_mastering">Mastering. Lange bestanden duren veel te lang — alleen korte nummers</string>
+    <string name="caution_level">Het volume wordt gemeten in LUFS en ingesteld op het doelniveau. Dit is de huidige standaardmeting die YouTube en Spotify gebruiken om het volume gelijk te trekken</string>
+    <string name="credit_mastering">Mastering wordt gedaan door een engine uit de 音圧爆上げ君-serie (phase_limiter).</string>
+
+    <string name="run_button">Uitvoeren</string>
+    <string name="running_mastering">Mastering bezig…</string>
+    <string name="running_level">Volume wordt aangepast…</string>
+    <string name="save_result">Resultaat opslaan</string>
+    <string name="play_result">Afspelen</string>
+
+    <string name="autosave_chosen_unusable_prefix">De gekozen opslaglocatie kon niet worden gebruikt, </string>
+    <string name="autosave_saved">Opgeslagen in %1$s: %2$s</string>
+    <string name="autosave_failed">Automatisch opslaan mislukt (%1$s). U kunt opslaan via \"Resultaat opslaan\".</string>
+    <string name="autosave_note_sd">De SD-kaart kon niet worden gebruikt, </string>
+
+    <string name="load_failed">Laden mislukt: %1$s</string>
+    <string name="saved">Opgeslagen</string>
+    <string name="save_failed">Opslaan mislukt: %1$s</string>
+    <string name="playing_restart_hint">Afspelen bezig (druk nogmaals voor vanaf het begin)</string>
+    <string name="play_failed">Afspelen mislukt: %1$s</string>
+
+    <string name="channel_name">Verwerking uitvoeren</string>
+    <string name="channel_desc">Melding tijdens mastering / volume aanpassen</string>
+    <string name="notif_elapsed">Verstreken tijd: %1$s</string>
+    <string name="notif_done_title">Klaar</string>
+    <string name="notif_failed_title">Mislukt</string>
+    <string name="notif_done_saved">%1$s (opgeslagen in %2$s)</string>
+    <string name="notif_done_autosave_failed">%1$s (automatisch opslaan mislukt)</string>
+
+    <string name="log_done">Voltooid: %1$s (%2$d bytes)</string>
+    <string name="log_failed">Mislukt: %1$s</string>
+    <string name="log_autosave">Automatisch opslaan: %1$s / %2$s</string>
+    <string name="log_chosen_unusable">De gekozen opslaglocatie kon niet worden gebruikt (%1$s). Opslaan in %2$s.</string>
+    <string name="log_sd_failed">Opslaan op de SD-kaart mislukt (%1$s). Opslaan in %2$s in de interne opslag.</string>
+    <string name="log_autosave_failed">Automatisch opslaan mislukt: %1$s</string>
+
+    <string name="sd_place_label">%1$s op de SD-kaart</string>
+
+    <string name="err_folder_not_found">Opslagmap niet gevonden</string>
+    <string name="err_create_failed">Kon bestand niet maken</string>
+    <string name="err_open_write_failed">Kon niet openen om te schrijven</string>
+    <string name="err_no_storage_permission">Geen opslagtoestemming, kan niet schrijven naar de standaard opslaglocatie</string>
+    <string name="err_mediastore_failed">Kon niet registreren in MediaStore</string>
+    <string name="err_mkdir_failed">Kon opslagmap niet maken</string>
+
+    <string name="files_selected_count">%1$d bestanden geselecteerd</string>
+    <string name="clear_queue">Lijst wissen</string>
+    <string name="duplicate_skipped">%1$d stonden al in de lijst en zijn niet toegevoegd</string>
+    <string name="batch_progress">%1$d/%2$d %3$s</string>
+    <string name="log_batch_item">Verwerken %1$d/%2$d: %3$s</string>
+    <string name="batch_summary">Voltooid %1$d / Mislukt %2$d</string>
+    <string name="batch_failed_label">Mislukt: %1$s</string>
+    <string name="log_batch_kept">Automatisch opslaan mislukt, dus het resultaat is in de app bewaard: %1$s</string>
+    <string name="cancel_btn">Annuleren</string>
+    <string name="cancelling">Annuleren…</string>
+    <string name="cancelled_msg">Geannuleerd</string>
+    <string name="batch_cancelled_fmt">Geannuleerd (%1$d voltooid)</string>
+</resources>

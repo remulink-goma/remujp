@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android版 REMUJP VOL (試作) の画面文言。日本語がベース (既定)。
+     他の言語は values-<言語>/strings.xml。端末のシステム言語に自動で追随し、
+     対応が無ければこの日本語に戻る。ファイル名・パス・外部ツールの出力は
+     ここを通さない (Windows版 Localization と同じ方針)。 -->
+<resources>
+    <string name="app_name">REMUJP_VOL</string>
+    <string name="title_text">REMUJP VOL (Android試作)</string>
+
+    <string name="pick_file">ファイルを選ぶ</string>
+    <string name="not_selected">未選択</string>
+    <string name="file_size">%1$s (%2$d bytes)</string>
+
+    <string name="dest_choose">保存先フォルダーを選ぶ</string>
+    <string name="dest_reset">既定に戻す</string>
+    <string name="dest_label_default">保存先: %1$s（既定）</string>
+    <string name="dest_label_folder">保存先: %1$s</string>
+    <string name="folder_place">フォルダー「%1$s」</string>
+    <string name="chosen_folder_generic">選択したフォルダー</string>
+    <string name="dest_set_failed">保存先の設定に失敗: %1$s</string>
+
+    <string name="mode_mastering_label">マスタリング (mastering5 / -9)</string>
+    <string name="mode_level_label">音量調整 (LUFS)</string>
+    <string name="balance_check">左右を合わせてからマスタリング</string>
+    <string name="target_label">目標レベル</string>
+    <string name="target_unit">LUFS</string>
+    <string name="caution_mastering">マスタリングします。長いファイルは時間がかかり過ぎます。短い曲だけに</string>
+    <string name="caution_level">音量はLUFSで測って、目標レベルにそろえます。YouTubeやSpotifyが音量をそろえる時に使う、今の標準の測り方です</string>
+    <string name="credit_mastering">マスタリングは「音圧爆上げ君」系のエンジン（phase_limiter）が行います。</string>
+
+    <string name="run_button">実行</string>
+    <string name="running_mastering">マスタリング中…</string>
+    <string name="running_level">音量調整中…</string>
+    <string name="save_result">結果を保存</string>
+    <string name="play_result">再生</string>
+
+    <string name="autosave_chosen_unusable_prefix">選んだ保存先が使えなかったため、</string>
+    <string name="autosave_saved">%1$s に保存しました: %2$s</string>
+    <string name="autosave_failed">自動保存に失敗しました (%1$s)。「結果を保存」から保存できます。</string>
+    <string name="autosave_note_sd">SDカードが使えなかったため、</string>
+
+    <string name="load_failed">読み込み失敗: %1$s</string>
+    <string name="saved">保存しました</string>
+    <string name="save_failed">保存失敗: %1$s</string>
+    <string name="playing_restart_hint">再生中 (もう一度押すと先頭から)</string>
+    <string name="play_failed">再生失敗: %1$s</string>
+
+    <string name="channel_name">処理の実行</string>
+    <string name="channel_desc">マスタリング / 音量調整の実行中通知</string>
+    <string name="notif_elapsed">経過 %1$s</string>
+    <string name="notif_done_title">完了</string>
+    <string name="notif_failed_title">失敗</string>
+    <string name="notif_done_saved">%1$s（%2$s に保存）</string>
+    <string name="notif_done_autosave_failed">%1$s（自動保存は失敗）</string>
+
+    <string name="log_done">完了: %1$s (%2$d bytes)</string>
+    <string name="log_failed">失敗: %1$s</string>
+    <string name="log_autosave">自動保存: %1$s / %2$s</string>
+    <string name="log_chosen_unusable">選んだ保存先が使えませんでした (%1$s)。%2$s に保存します。</string>
+    <string name="log_sd_failed">SDカードに保存できませんでした (%1$s)。本体の %2$s に保存します。</string>
+    <string name="log_autosave_failed">自動保存に失敗: %1$s</string>
+
+    <string name="sd_place_label">SDカードの %1$s</string>
+
+    <string name="err_folder_not_found">保存先フォルダーが見つかりません</string>
+    <string name="err_create_failed">ファイルを作成できませんでした</string>
+    <string name="err_open_write_failed">書き込みを開けませんでした</string>
+    <string name="err_no_storage_permission">ストレージ権限がないため既定の保存先に書けません</string>
+    <string name="err_mediastore_failed">MediaStore に登録できませんでした</string>
+    <string name="err_mkdir_failed">保存先フォルダーを作れませんでした</string>
+
+    <string name="files_selected_count">%1$d件のファイル</string>
+    <string name="clear_queue">一覧をクリア</string>
+    <string name="duplicate_skipped">%1$d件は既に一覧にあるため、追加しませんでした</string>
+    <string name="batch_progress">%1$d/%2$d %3$s</string>
+    <string name="log_batch_item">処理 %1$d/%2$d: %3$s</string>
+    <string name="batch_summary">完了 %1$d件 / 失敗 %2$d件</string>
+    <string name="batch_failed_label">失敗: %1$s</string>
+    <string name="log_batch_kept">自動保存できなかったため、結果をアプリ内に残しました: %1$s</string>
+    <string name="cancel_btn">やめる</string>
+    <string name="cancelling">やめています…</string>
+    <string name="cancelled_msg">やめました</string>
+    <string name="batch_cancelled_fmt">やめました（完了 %1$d件）</string>
+</resources>

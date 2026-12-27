@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Platforms>x64</Platforms>
+    <AssemblyName>REMUJP</AssemblyName>
+    <RootNamespace>REMUJP</RootNamespace>
+    <Version>0.1.97</Version>
+    <ApplicationIcon>REMUJP.ico</ApplicationIcon>
+    <Product>REMUJP</Product>
+    <AssemblyTitle>REMUJP</AssemblyTitle>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../src/REMUJP/Core.cs" Link="Core.cs" />
+    <Compile Include="../src/REMUJP/Config.cs" Link="Config.cs" />
+    <Compile Include="../src/REMUJP/ConfigFiles.cs" Link="ConfigFiles.cs" />
+    <Compile Include="../src/REMUJP/LegacyZeroConfig.cs" Link="LegacyZeroConfig.cs" />
+    <Compile Include="../src/REMUJP/WindowPlacement.cs" Link="WindowPlacement.cs" />
+    <Compile Include="../src/REMUJP/History.cs" Link="History.cs" />
+    <Compile Include="../src/REMUJP/ListLayout.cs" Link="ListLayout.cs" />
+    <Compile Include="../src/REMUJP/Transfer.cs" Link="Transfer.cs" />
+    <Compile Include="../src/REMUJP/Deletion.cs" Link="Deletion.cs" />
+    <Compile Include="../src/REMUJP/Destination.cs" Link="Destination.cs" />
+    <Compile Include="../src/REMUJP/MenuTheme.cs" Link="MenuTheme.cs" />
+    <Compile Include="../src/REMUJP/DisplaySettings.cs" Link="DisplaySettings.cs" />
+    <Compile Include="../src/REMUJP/FileTime.cs" Link="FileTime.cs" />
+    <Compile Include="../src/REMUJP/Archive.cs" Link="Archive.cs" />
+    <Compile Include="../src/REMUJP/DragDrop.cs" Link="DragDrop.cs" />
+    <Compile Include="../src/REMUJP/DropOpen.cs" Link="DropOpen.cs" />
+    <Compile Include="../src/REMUJP/ContextMenuRules.cs" Link="ContextMenuRules.cs" />
+    <Compile Include="../src/REMUJP/ShellProperties.cs" Link="ShellProperties.cs" />
+    <Compile Include="../src/REMUJP/Shortcut.cs" Link="Shortcut.cs" />
+    <Compile Include="../src/REMUJP/DriveBarRules.cs" Link="DriveBarRules.cs" />
+    <Compile Include="../src/REMUJP/StartFolder.cs" Link="StartFolder.cs" />
+    <Compile Include="../src/REMUJP/HeaderText.cs" Link="HeaderText.cs" />
+    <Compile Include="../src/REMUJP/ViewerText.cs" Link="ViewerText.cs" />
+    <Compile Include="../src/REMUJP/Localization.cs" Link="Localization.cs" />
+    <Compile Include="../src/REMUJP/Strings.*.cs" LinkBase="Strings" />
+  </ItemGroup>
+</Project>

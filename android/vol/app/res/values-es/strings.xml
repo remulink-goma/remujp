@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">REMUJP_VOL</string>
+    <string name="title_text">REMUJP VOL (Android de prueba)</string>
+
+    <string name="pick_file">Elegir archivo</string>
+    <string name="not_selected">Sin seleccionar</string>
+    <string name="file_size">%1$s (%2$d bytes)</string>
+
+    <string name="dest_choose">Elegir carpeta de destino</string>
+    <string name="dest_reset">Restablecer predeterminado</string>
+    <string name="dest_label_default">Destino: %1$s (predeterminado)</string>
+    <string name="dest_label_folder">Destino: %1$s</string>
+    <string name="folder_place">carpeta «%1$s»</string>
+    <string name="chosen_folder_generic">Carpeta seleccionada</string>
+    <string name="dest_set_failed">No se pudo establecer el destino: %1$s</string>
+
+    <string name="mode_mastering_label">Masterización (mastering5 / -9)</string>
+    <string name="mode_level_label">Ajuste de volumen (LUFS)</string>
+    <string name="balance_check">Equilibrar L/R y luego masterizar</string>
+    <string name="target_label">Nivel objetivo</string>
+    <string name="target_unit">LUFS</string>
+    <string name="caution_mastering">Masterización. Los archivos largos tardan demasiado: solo canciones cortas</string>
+    <string name="caution_level">El volumen se mide en LUFS y se nivela al nivel objetivo. Es el método de medición estándar actual que usan YouTube y Spotify para nivelar el volumen</string>
+    <string name="credit_mastering">La masterización la realiza el motor de la serie 音圧爆上げ君 (phase_limiter).</string>
+
+    <string name="run_button">Ejecutar</string>
+    <string name="running_mastering">Masterizando…</string>
+    <string name="running_level">Ajustando el volumen…</string>
+    <string name="save_result">Guardar resultado</string>
+    <string name="play_result">Reproducir</string>
+
+    <string name="autosave_chosen_unusable_prefix">No se pudo usar el destino seleccionado, así que </string>
+    <string name="autosave_saved">Guardado en %1$s: %2$s</string>
+    <string name="autosave_failed">El guardado automático falló (%1$s). Puedes guardarlo desde «Guardar resultado».</string>
+    <string name="autosave_note_sd">No se pudo usar la tarjeta SD, así que </string>
+
+    <string name="load_failed">Error al cargar: %1$s</string>
+    <string name="saved">Guardado</string>
+    <string name="save_failed">Error al guardar: %1$s</string>
+    <string name="playing_restart_hint">Reproduciendo (pulsa de nuevo para empezar desde el principio)</string>
+    <string name="play_failed">Error de reproducción: %1$s</string>
+
+    <string name="channel_name">Procesamiento</string>
+    <string name="channel_desc">Notificaciones durante la masterización / ajuste de volumen</string>
+    <string name="notif_elapsed">Tiempo transcurrido: %1$s</string>
+    <string name="notif_done_title">Listo</string>
+    <string name="notif_failed_title">Error</string>
+    <string name="notif_done_saved">%1$s (guardado en %2$s)</string>
+    <string name="notif_done_autosave_failed">%1$s (falló el guardado automático)</string>
+
+    <string name="log_done">Listo: %1$s (%2$d bytes)</string>
+    <string name="log_failed">Error: %1$s</string>
+    <string name="log_autosave">Guardado automático: %1$s / %2$s</string>
+    <string name="log_chosen_unusable">No se pudo usar el destino seleccionado (%1$s). Se guardará en %2$s.</string>
+    <string name="log_sd_failed">No se pudo guardar en la tarjeta SD (%1$s). Se guardará en %2$s del almacenamiento interno.</string>
+    <string name="log_autosave_failed">Falló el guardado automático: %1$s</string>
+
+    <string name="sd_place_label">%1$s en la tarjeta SD</string>
+
+    <string name="err_folder_not_found">No se encontró la carpeta de destino</string>
+    <string name="err_create_failed">No se pudo crear el archivo</string>
+    <string name="err_open_write_failed">No se pudo abrir para escritura</string>
+    <string name="err_no_storage_permission">Sin permiso de almacenamiento para escribir en el destino predeterminado</string>
+    <string name="err_mediastore_failed">No se pudo registrar en MediaStore</string>
+    <string name="err_mkdir_failed">No se pudo crear la carpeta de destino</string>
+
+    <string name="files_selected_count">%1$d archivos seleccionados</string>
+    <string name="clear_queue">Borrar la lista</string>
+    <string name="duplicate_skipped">%1$d ya estaban en la lista y no se agregaron</string>
+    <string name="batch_progress">%1$d/%2$d %3$s</string>
+    <string name="log_batch_item">Procesando %1$d/%2$d: %3$s</string>
+    <string name="batch_summary">Completados %1$d / Fallidos %2$d</string>
+    <string name="batch_failed_label">Error: %1$s</string>
+    <string name="log_batch_kept">El guardado automático falló, así que el resultado se quedó en la app: %1$s</string>
+    <string name="cancel_btn">Cancelar</string>
+    <string name="cancelling">Cancelando…</string>
+    <string name="cancelled_msg">Cancelado</string>
+    <string name="batch_cancelled_fmt">Cancelado (%1$d completados)</string>
+</resources>

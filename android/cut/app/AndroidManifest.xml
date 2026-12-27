@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="jp.remu.movie"
+    android:versionCode="1"
+    android:versionName="0.1.0">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+    <!-- ファイルの選択はSAF。仕上げ結果の自動保存先は、SAFで選んだ
+         フォルダ (権限を永続化) か、未設定なら既定の Movies/REMUJP_CUT
+         (SDカードがあれば本体でなく SD 側を優先。API 29+ は MediaStore
+         なので権限不要)。ネット権限なし。 -->
+    <!-- API 28以下では既定の保存先が公開 Movies フォルダへの直書きに
+         なるため、その世代だけ書き込み許可が要る (maxSdkVersion で限定)。 -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <!-- 仕上げを別アプリへ切り替えても続けさせるための Foreground Service 用。
+         種別は試作群と同じ dataSync (mediaProcessing は API 35 の種別だが、
+         コンパイル SDK 34 の aapt2 が値を知らず manifest に書けないため、
+         ツールチェーンを SDK 35 に上げるまでは dataSync で代替する。
+         起動は常に前面の画面からなので、dataSync の背景起動制限には当たらない)。 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:extractNativeLibs="true"
+        android:allowBackup="false"
+        android:theme="@android:style/Theme.Material.Light">
+        <activity android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <service android:name=".FinishService"
+            android:exported="false"
+            android:stopWithTask="false"
+            android:foregroundServiceType="dataSync" />
+        <!-- 「結果を再生」で、キャッシュ内の結果ファイルを端末の
+             プレイヤーへ content:// で渡すための自前プロバイダ
+             (androidx の FileProvider は無いビルドなので最小実装)。
+             exported=false + 都度の読み取り許可付与で開く。 -->
+        <provider android:name=".ResultProvider"
+            android:authorities="jp.remu.movie.resultprovider"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+    </application>
+</manifest>

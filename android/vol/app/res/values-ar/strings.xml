@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">REMUJP_VOL</string>
+    <string name="title_text">REMUJP VOL (نسخة Android التجريبية)</string>
+
+    <string name="pick_file">اختيار ملف</string>
+    <string name="not_selected">غير محدد</string>
+    <string name="file_size">%1$s (%2$d bytes)</string>
+
+    <string name="dest_choose">اختيار مجلد الحفظ</string>
+    <string name="dest_reset">العودة إلى الافتراضي</string>
+    <string name="dest_label_default">وجهة الحفظ: %1$s (افتراضي)</string>
+    <string name="dest_label_folder">وجهة الحفظ: %1$s</string>
+    <string name="folder_place">المجلد \"%1$s\"</string>
+    <string name="chosen_folder_generic">المجلد المختار</string>
+    <string name="dest_set_failed">فشل تعيين وجهة الحفظ: %1$s</string>
+
+    <string name="mode_mastering_label">الماسترينغ (mastering5 / -9)</string>
+    <string name="mode_level_label">ضبط مستوى الصوت (LUFS)</string>
+    <string name="balance_check">موازنة اليسار واليمين قبل الماسترينغ</string>
+    <string name="target_label">المستوى المستهدف</string>
+    <string name="target_unit">LUFS</string>
+    <string name="caution_mastering">الماسترينغ. الملفات الطويلة تستغرق وقتًا طويلًا جدًا — للأغاني القصيرة فقط</string>
+    <string name="caution_level">يُقاس مستوى الصوت بوحدة LUFS ويُضبط على المستوى المستهدف. هذه هي طريقة القياس القياسية الحالية التي يستخدمها YouTube وSpotify لتوحيد مستوى الصوت</string>
+    <string name="credit_mastering">تتم الماسترينغ بواسطة محرك من سلسلة 音圧爆上げ君 (phase_limiter).</string>
+
+    <string name="run_button">تنفيذ</string>
+    <string name="running_mastering">جارٍ الماسترينغ…</string>
+    <string name="running_level">جارٍ ضبط مستوى الصوت…</string>
+    <string name="save_result">حفظ النتيجة</string>
+    <string name="play_result">تشغيل</string>
+
+    <string name="autosave_chosen_unusable_prefix">تعذر استخدام وجهة الحفظ المختارة، لذا </string>
+    <string name="autosave_saved">تم الحفظ في %1$s: %2$s</string>
+    <string name="autosave_failed">فشل الحفظ التلقائي (%1$s). يمكنك الحفظ من \"حفظ النتيجة\".</string>
+    <string name="autosave_note_sd">تعذر استخدام بطاقة SD، لذا </string>
+
+    <string name="load_failed">فشل التحميل: %1$s</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="save_failed">فشل الحفظ: %1$s</string>
+    <string name="playing_restart_hint">قيد التشغيل (اضغط مرة أخرى للبدء من الأول)</string>
+    <string name="play_failed">فشل التشغيل: %1$s</string>
+
+    <string name="channel_name">تنفيذ المعالجة</string>
+    <string name="channel_desc">إشعار أثناء الماسترينغ / ضبط مستوى الصوت</string>
+    <string name="notif_elapsed">الوقت المنقضي: %1$s</string>
+    <string name="notif_done_title">تم</string>
+    <string name="notif_failed_title">فشل</string>
+    <string name="notif_done_saved">%1$s (تم الحفظ في %2$s)</string>
+    <string name="notif_done_autosave_failed">%1$s (فشل الحفظ التلقائي)</string>
+
+    <string name="log_done">اكتمل: %1$s (%2$d bytes)</string>
+    <string name="log_failed">فشل: %1$s</string>
+    <string name="log_autosave">الحفظ التلقائي: %1$s / %2$s</string>
+    <string name="log_chosen_unusable">تعذر استخدام وجهة الحفظ المختارة (%1$s). سيتم الحفظ في %2$s.</string>
+    <string name="log_sd_failed">تعذر الحفظ على بطاقة SD (%1$s). سيتم الحفظ في %2$s في التخزين الداخلي.</string>
+    <string name="log_autosave_failed">فشل الحفظ التلقائي: %1$s</string>
+
+    <string name="sd_place_label">%1$s على بطاقة SD</string>
+
+    <string name="err_folder_not_found">لم يتم العثور على مجلد الحفظ</string>
+    <string name="err_create_failed">تعذر إنشاء الملف</string>
+    <string name="err_open_write_failed">تعذر الفتح للكتابة</string>
+    <string name="err_no_storage_permission">لا توجد إذن تخزين، لا يمكن الكتابة إلى وجهة الحفظ الافتراضية</string>
+    <string name="err_mediastore_failed">تعذر التسجيل في MediaStore</string>
+    <string name="err_mkdir_failed">تعذر إنشاء مجلد الحفظ</string>
+
+    <string name="files_selected_count">تم اختيار %1$d ملفات</string>
+    <string name="clear_queue">مسح القائمة</string>
+    <string name="duplicate_skipped">%1$d موجودة بالفعل في القائمة ولم تُضف</string>
+    <string name="batch_progress">%1$d/%2$d %3$s</string>
+    <string name="log_batch_item">جارٍ معالجة %1$d/%2$d: %3$s</string>
+    <string name="batch_summary">اكتمل %1$d / فشل %2$d</string>
+    <string name="batch_failed_label">فشل: %1$s</string>
+    <string name="log_batch_kept">فشل الحفظ التلقائي، لذا تم الاحتفاظ بالنتيجة في التطبيق: %1$s</string>
+    <string name="cancel_btn">إلغاء</string>
+    <string name="cancelling">جارٍ الإلغاء…</string>
+    <string name="cancelled_msg">تم الإلغاء</string>
+    <string name="batch_cancelled_fmt">تم الإلغاء (اكتمل %1$d)</string>
+</resources>

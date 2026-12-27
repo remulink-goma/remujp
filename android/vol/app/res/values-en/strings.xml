@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">REMUJP_VOL</string>
+    <string name="title_text">REMUJP VOL (Android trial)</string>
+
+    <string name="pick_file">Choose file</string>
+    <string name="not_selected">Not selected</string>
+    <string name="file_size">%1$s (%2$d bytes)</string>
+
+    <string name="dest_choose">Choose destination folder</string>
+    <string name="dest_reset">Reset to default</string>
+    <string name="dest_label_default">Destination: %1$s (default)</string>
+    <string name="dest_label_folder">Destination: %1$s</string>
+    <string name="folder_place">Folder \"%1$s\"</string>
+    <string name="chosen_folder_generic">Selected folder</string>
+    <string name="dest_set_failed">Failed to set destination: %1$s</string>
+
+    <string name="mode_mastering_label">Mastering (mastering5 / -9)</string>
+    <string name="mode_level_label">Volume leveling (LUFS)</string>
+    <string name="balance_check">Balance L/R, then master</string>
+    <string name="target_label">Target level</string>
+    <string name="target_unit">LUFS</string>
+    <string name="caution_mastering">Mastering. Long files take far too long — short songs only</string>
+    <string name="caution_level">Volume is measured in LUFS and leveled to the target level. This is the current standard method YouTube and Spotify use to level volume</string>
+    <string name="credit_mastering">Mastering is done by the 音圧爆上げ君 engine (phase_limiter).</string>
+
+    <string name="run_button">Run</string>
+    <string name="running_mastering">Mastering…</string>
+    <string name="running_level">Leveling volume…</string>
+    <string name="save_result">Save result</string>
+    <string name="play_result">Play</string>
+
+    <string name="autosave_chosen_unusable_prefix">The selected destination could not be used, so </string>
+    <string name="autosave_saved">Saved to %1$s: %2$s</string>
+    <string name="autosave_failed">Auto-save failed (%1$s). You can save it from \"Save result\".</string>
+    <string name="autosave_note_sd">The SD card could not be used, so </string>
+
+    <string name="load_failed">Load failed: %1$s</string>
+    <string name="saved">Saved</string>
+    <string name="save_failed">Save failed: %1$s</string>
+    <string name="playing_restart_hint">Playing (press again to restart from the beginning)</string>
+    <string name="play_failed">Playback failed: %1$s</string>
+
+    <string name="channel_name">Processing</string>
+    <string name="channel_desc">Notifications while mastering / volume leveling is running</string>
+    <string name="notif_elapsed">Elapsed %1$s</string>
+    <string name="notif_done_title">Done</string>
+    <string name="notif_failed_title">Failed</string>
+    <string name="notif_done_saved">%1$s (saved to %2$s)</string>
+    <string name="notif_done_autosave_failed">%1$s (auto-save failed)</string>
+
+    <string name="log_done">Done: %1$s (%2$d bytes)</string>
+    <string name="log_failed">Failed: %1$s</string>
+    <string name="log_autosave">Auto-save: %1$s / %2$s</string>
+    <string name="log_chosen_unusable">The selected destination could not be used (%1$s). Saving to %2$s.</string>
+    <string name="log_sd_failed">Could not save to the SD card (%1$s). Saving to %2$s in internal storage.</string>
+    <string name="log_autosave_failed">Auto-save failed: %1$s</string>
+
+    <string name="sd_place_label">%1$s on the SD card</string>
+
+    <string name="err_folder_not_found">Destination folder not found</string>
+    <string name="err_create_failed">Could not create the file</string>
+    <string name="err_open_write_failed">Could not open for writing</string>
+    <string name="err_no_storage_permission">No storage permission to write to the default destination</string>
+    <string name="err_mediastore_failed">Could not register in MediaStore</string>
+    <string name="err_mkdir_failed">Could not create the destination folder</string>
+
+    <string name="files_selected_count">%1$d files selected</string>
+    <string name="clear_queue">Clear list</string>
+    <string name="duplicate_skipped">%1$d already in the list, not added</string>
+    <string name="batch_progress">%1$d/%2$d %3$s</string>
+    <string name="log_batch_item">Processing %1$d/%2$d: %3$s</string>
+    <string name="batch_summary">Done %1$d / Failed %2$d</string>
+    <string name="batch_failed_label">Failed: %1$s</string>
+    <string name="log_batch_kept">Auto-save failed, so the result was kept in the app: %1$s</string>
+    <string name="cancel_btn">Cancel</string>
+    <string name="cancelling">Stopping…</string>
+    <string name="cancelled_msg">Stopped</string>
+    <string name="batch_cancelled_fmt">Stopped (%1$d completed)</string>
+</resources>
